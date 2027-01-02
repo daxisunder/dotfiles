@@ -20,7 +20,7 @@ imagebox {
 
 
 entry {
-  width: 12%;
+  width: 9%;
   placeholder: " 🎞️ Choose Wallpaper";
 }
 
